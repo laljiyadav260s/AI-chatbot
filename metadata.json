@@ -1,0 +1,8 @@
+{
+  "name": "JIMI",
+  "description": "my ai",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ]
+}
